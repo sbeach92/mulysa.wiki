@@ -1,33 +1,28 @@
 [![Build status](https://github.com/TampereHacklab/mulysa/actions/workflows/tox.yml/badge.svg?branch=master)](https://github.com/TampereHacklab/mulysa/actions/workflows/tox.yml)
 [![Coverage Status](https://coveralls.io/repos/github/TampereHacklab/mulysa/badge.svg?branch=master)](https://coveralls.io/github/TampereHacklab/mulysa?branch=master)
+
 #Mulysa
 
 asylum[::-1] is a member management system developed initaly to Tampere Hacklab. Vaasa Hacklab has adobted mylsa to be allso they member management system. Jyväskylä Hacklab is conscidering mylsa to be their management system and contributed this project allso.
 
 # Idea
 
-Tampere Hacklab has been growing and member management has become pretty labour intensive.
-This project tries to automate the boring parts by automating the communication with members,
-managing the door access and managing the LDAP account creation (some of this is still on the TODO list).
+Mulysa idea is to automate usermanagement.
+Cherries included to Mulysa:
+* Member application form
+* Gathering bank information
+* Managing payments
+* Sending reminders
+* Managing user services
+* Providing user authentication to other digitalservices
+* Door opener API
 
 Most of this works around our "User" model which can do multiple things
+See more on [Features](https://github.com/sbeach92/mulysa/wiki/Mulysa-features) page
 
-* Member can be registered as a new member
-  * Member has to accept terms and conditions
-  * Member will fill in their basic information like name, email, phone and address
-  * Mulysa will generate a member id and bank reference number for this member
-  * Mulysa will send an email to the new member stating how to pay their membership fee
-* Treasurer can fetch information about new members
-  * a simple list of all new members
-  * a simple update call for treasurer to mark the members as being "watched"
-* Treasurer can update "active" information of the member
-  * when the member has paid their fees normally Treasurer will send a message to Mulysa to set the member active = true
-  * when the member has not paid their fees Treasurer will set the member as active = false
-* Member can request to leave Tampere Hacklab
-  * Member fills in their email address
-  * Mulysa sends email with a confirmation link and information to the Member
-  * If member uses the activation link within X days the member will be MarkedForDeletion and deleted after XX days
-* Door access can be automated with nfc or phone number
+
+
+
 
 # Start developing
 
